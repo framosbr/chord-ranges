@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this notebook, please cite it and the manuscript below."
+type: software
+title: "Particle sizes from a histogram of chord lengths"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+authors:
+  - family-names: Ramos
+    given-names: Fabio
+    affiliation: "Universidade Federal do Paraná"
+    email: ramos.fabio@ufpr.br
+  - family-names: Leal
+    given-names: "Henry W. N."
+    affiliation: "FGV EMAp and Universidade Federal do Rio de Janeiro"
+  - family-names: "de Oliveira"
+    given-names: "Pedro H. A."
+    affiliation: "Universidade Federal do Paraná"
+keywords:
+  - chord length distribution
+  - particle size distribution
+  - inverse problems
+  - linear programming
+  - partial identification
+preferred-citation:
+  type: unpublished
+  title: "Particle sizing from chord lengths: what is identified and what is not"
+  year: 2026
+  authors:
+    - family-names: Ramos
+      given-names: Fabio
+    - family-names: Leal
+      given-names: "Henry W. N."
+    - family-names: "de Oliveira"
+      given-names: "Pedro H. A."
