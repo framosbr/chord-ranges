@@ -12,7 +12,7 @@ This notebook takes your histogram of chord lengths and returns **guaranteed ran
 
 All the ranges contain the true values at once, with the confidence that you choose and whatever the size distribution is.
 
-![Two populations with very different shares of large particles, and their histograms, which both agree with the same data](images/two_populations.png)
+![Two populations with very different shares of large particles, and their histograms, which both agree with the same data](two_populations.png)
 
 *Two size distributions that explain the same 6,000 chords. One has 4.2% of its particles above radius 5, and the other has 22.5%. The histogram cannot tell them apart.*
 
@@ -44,7 +44,7 @@ One number in Section 1 of the notebook selects the case:
 
 All the examples are simulated, so that the true values are known. Each case has a cell of its own that you can change. For your own data you need the bin edges, the **raw number of chords** in each bin, and the smallest and the largest size that can be present. The numbers can be typed in the cell or read from a file such as `example_histogram.csv`.
 
-![Range of the share of particles above each size, and range of the share in each size class](images/summary.png)
+![Range of the share of particles above each size, and range of the share in each size class](summary.png)
 
 *The summary figure of Example 1.*
 
