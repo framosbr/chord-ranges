@@ -24,7 +24,7 @@ keywords:
   - partial identification
 preferred-citation:
   type: unpublished
-  title: "Particle sizing from chord lengths: what is identified and what is not"
+  title: "Particle sizing from chord lengths: what is identified, and guaranteed bounds for what is not"
   year: 2026
   authors:
     - family-names: Ramos

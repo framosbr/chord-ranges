@@ -74,7 +74,7 @@ If one of these conditions fails, so may the guarantee, and the notebook cannot 
 
 The theory and the proofs are in
 
-> F. Ramos, H. W. N. Leal and P. H. A. de Oliveira, *Particle sizing from chord lengths: what is identified and what is not*, manuscript, 2026.
+> F. Ramos, H. W. N. Leal and P. H. A. de Oliveira, *Particle sizing from chord lengths: what is identified, and guaranteed bounds for what is not*, manuscript, 2026.
 
 ## Authors
 
